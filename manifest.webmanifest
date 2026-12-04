@@ -1,0 +1,11 @@
+{
+  "name": "TOEIC 単語",
+  "short_name": "TOEIC単語",
+  "description": "TOEIC英単語の4択学習・復習アプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff5fa",
+  "theme_color": "#fff1f7",
+  "lang": "ja"
+}
